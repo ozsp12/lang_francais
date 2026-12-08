@@ -1,32 +1,17 @@
 # Leçon 01 — Se présenter et parler du quotidien
 
 **Niveau :** A1  
-**Date de la séance :** 1er novembre 2026  
-**Auteur :** Osvaldo L. Santos-Pereira
+**Auteur :** Osvaldo L. Santos-Pereira  
+**Langue des explications :** portugais
 
-## Présentation
+Cette première séance présente les salutations, les conversations quotidiennes, les objets, les lieux, les couleurs et les aliments. Les dialogues opposent Oz, un savant un peu mégalomane, à Dorothy, qui ramène régulièrement ses projets à la vie quotidienne. Une biographie de Blaise Pascal clôt la séance.
 
-Cette première séance présente les salutations, les formules de présentation, les objets de la vie quotidienne, les lieux, les couleurs et les aliments. Les personnages **Oz** et **Dorothy** échangent dans un dialogue fictif et humoristique ; les traductions, les explications et les exercices utilisent le portugais.
+## Ressources
 
-## Composition du document
+- [Document PDF complet](lesson01.pdf)
+- [Source LuaLaTeX](lesson01.tex)
+- [Images](images/) : illustrations du vocabulaire et portrait artistique de Blaise Pascal
 
-Le document de la séance comporte une couverture, un dialogue, quatre ensembles de vocabulaire illustré (neuf termes par thème), des explications de grammaire, un tableau de conjugaison, des notes de prononciation, des exercices et une biographie bilingue de **Blaise Pascal**.
+## Compilation
 
-## Fichiers de la séance
-
-Le dossier est prévu pour accueillir :
-
-- `lesson01.tex` — source principale en LuaLaTeX ;
-- `lesson01.pdf` — PDF compilé de la séance ;
-- `images/` — images incorporées au document, y compris les illustrations de vocabulaire et le portrait artistique de Pascal.
-
-## Reproduction
-
-Après avoir installé une distribution TeX disposant de LuaLaTeX et des polices nécessaires, compiler :
-
-```bash
-lualatex lesson01.tex
-lualatex lesson01.tex
-```
-
-La documentation sera actualisée lors des révisions du cours.
+Exécuter deux fois `lualatex lesson01.tex` dans ce répertoire. Le document est composé au format A5. Conserver le dossier `images/` à côté du fichier source.
